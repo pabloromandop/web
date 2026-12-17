@@ -21,7 +21,6 @@ window.SITE = {
   name: "Pablo Román Baro",
   role: "Cinematographer — Madrid",
   email: "info.pabloroman98@gmail.com",
-  phone: "+34 634 439 040",
   instagram: "https://www.instagram.com/pabloroman98/",
   vimeo: "https://vimeo.com/pabloroman",
   basedIn: "Madrid — available worldwide"

@@ -53,11 +53,6 @@
       </div>
 
       <div class="contact-item">
-        <span class="label">Phone</span>
-        <a data-site="phone" href="tel:+34634439040">+34 634 439 040</a>
-      </div>
-
-      <div class="contact-item">
         <span class="label">Follow</span>
         <a data-site="instagram" href="https://www.instagram.com/pabloroman98/">Instagram</a>
         <a data-site="vimeo" href="https://vimeo.com/pabloroman">Vimeo</a>
@@ -81,7 +76,6 @@
       var k = el.getAttribute("data-site");
       if (!site[k]) return;
       if (k === "email") { el.href = "mailto:" + site.email; el.textContent = site.email; }
-      else if (k === "phone") { el.href = "tel:" + site.phone.replace(/\s+/g, ""); el.textContent = site.phone; }
       else if (k === "basedIn") { el.textContent = site.basedIn; }
       else { el.href = site[k]; }
     });
